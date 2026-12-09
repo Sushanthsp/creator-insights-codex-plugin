@@ -1,0 +1,9 @@
+# Option A: OAuth authentication (recommended — run `codex mcp login creator_insights` after adding)
+[mcp_servers.creator_insights]
+url = "https://api.creatorinsights.in/mcp"
+
+# Option B: Saved Creator Insights MCP API key from https://dashboard.creatorinsights.in/apps/mcp
+# Export CREATOR_INSIGHTS_API_KEY in your shell environment before launching Codex.
+# [mcp_servers.creator_insights]
+# url = "https://api.creatorinsights.in/mcp"
+# env_http_headers = { "x-api-key" = "CREATOR_INSIGHTS_API_KEY" }

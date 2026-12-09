@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "creator-insights": {
+      "url": "https://api.creatorinsights.in/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://api.creatorinsights.in/authorize",
+            "tokenUrl": "https://api.creatorinsights.in/oauth/token",
+            "registrationUrl": "https://api.creatorinsights.in/oauth/register",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "creatorinsights:read",
+              "creatorinsights:write",
+              "creatorinsights:intelligence",
+              "creatorinsights:workspace:read",
+              "creatorinsights:workspace:write",
+              "creatorinsights:tracking:read",
+              "creatorinsights:tracking:write",
+              "creatorinsights:audit"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
